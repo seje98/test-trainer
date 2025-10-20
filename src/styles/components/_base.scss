@@ -1,0 +1,51 @@
+@use './_variables.scss' as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+
+body {
+  font-family: var(--font-family);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+  background-color: var(--color-bg-body);
+  min-width: 20rem;
+}
+
+.container {
+  max-width: var(--size-container);
+  margin: 0 auto;
+  padding: 0 var(--spacing-xl);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+}
+
+input, 
+select,
+textarea {
+  font-family: inherit;
+  outline: none;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.avatar-preview {
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}

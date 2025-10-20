@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Личный кабинет</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="/image/favicon/favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="/image/favicon/apple-touch-icon.png" sizes="any">
+    <link rel="apple-touch-icon" sizes="180x180" href="/image/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/image/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/image/favicon/favicon-16x16.png">
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__top">
+        <div class="header__container">
+          <div class="header__left">
+            <a href="#" class="logo"></a>
+            <div class="location">
+              <div class="location__img"></div>
+              <div class="location__text">Красноярск</div>
+            </div>
+          </div>
+          
+          <div class="header__right">
+            <a href="#" class="header__link">О проекте</a>
+            <a href="#" class="header__link">Блог</a>
+            <button class="burger-btn js-burger-btn" aria-label="Открыть меню">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <nav class="header__container header__nav-wrapper">
+        <div class="header__nav">
+          <a href="#" class="header__nav-link">Пункт 1</a>
+          <a href="#" class="header__nav-link">Пункт 2</a>
+          <a href="#" class="header__nav-link">Пункт 3</a>
+          <a href="#" class="header__nav-link">Пункт 4</a>
+        </div>
+        <div class="user-avatar">
+          <div class="user-avatar__image avatar-preview js-avatar-preview"></div>
+          <span class="user-avatar__name">Смирнов Владимир</span>
+        </div>
+      </nav>
+
+      <div class="mobile-menu js-mobile-menu">
+        <div class="mobile-menu__content">
+          <div class="mobile-menu__header">
+            <div class="user-avatar">
+              <div class="user-avatar__image avatar-preview js-avatar-preview"></div>
+              <span class="user-avatar__name">Смирнов Владимир</span>
+            </div>
+          </div>
+          <nav class="mobile-menu__nav">
+            <a href="#" class="mobile-menu__link">Пункт 1</a>
+            <a href="#" class="mobile-menu__link">Пункт 2</a>
+            <a href="#" class="mobile-menu__link">Пункт 3</a>
+            <a href="#" class="mobile-menu__link">Пункт 4</a>
+          </nav>
+          <div class="mobile-menu__footer">
+            <a href="#" class="mobile-menu__link">О проекте</a>
+            <a href="#" class="mobile-menu__link">Блог</a>
+            <div class="mobile-menu__location">
+              <div class="location location--mobile">
+                <div class="location__img"></div>
+                <div class="location__text">Красноярск</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mobile-menu__overlay js-mobile-menu-overlay"></div>
+    </header>
+
+    <main class="main">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="#" class="breadcrumbs__link">Главная</a>
+          <a href="#" class="breadcrumbs__link">Личный кабинет</a>
+          <a href="#" class="breadcrumbs__link">Настройки аккаунта</a>
+        </div>
+        
+        <h1 class="page-title">Настройки аккаунта</h1>
+        
+        <div class="account-layout">
+          <aside class="account-sidebar">
+            <div class="user-card">
+              <div class="user-card__avatar avatar-preview js-avatar-preview"></div>
+              <div class="user-card__name">Смирнов Владимир</div>
+            </div>
+            <nav class="sidebar-nav">
+              <a href="#" class="sidebar-nav__link" data-id="1">Уведомления</a>
+              <a href="#" class="sidebar-nav__link" data-id="2">Служба поддержки</a>
+              <a href="#" class="sidebar-nav__link sidebar-nav__link--active" data-id="3">Настройки аккаунта</a>
+            </nav>
+          </aside>
+            
+          <div class="account-content">
+            <h2 class="account-content__title">Настройки аккаунта</h2>
+            <form class="settings-form js-form" action="#" method="post" novalidate>
+              <div class="photo-upload">
+                <div class="photo-upload__area">
+                  <input type="file" 
+                         id="avatar-upload" 
+                         class="photo-upload__input" 
+                         accept=".jpg,.jpeg,.png"
+                         name="avatar"
+                         aria-describedby="avatar-help">
+                  <label for="avatar-upload" class="photo-upload__label">
+                    <span class="photo-upload__text">Загрузите <span class="photo-upload__text--mobile">или перетащите</span> фото</span>
+                  </label>
+                  <div class="photo-upload__preview avatar-preview js-avatar-preview"></div>
+                </div>
+                <div class="photo-upload__settings hidden">
+                  <div class="photo-upload__settings-edit js-photo-upload-edit"></div>
+                  <div class="photo-upload__settings-delete js-photo-upload-delete"></div>
+                </div>
+              </div>
+
+              <div class="form-field" data-id="1">
+                <label class="form-field__label" data-id="1">Фамилия</label>
+                <input type="text" name="last_name" class="form-field__input js-last-name-input" value="Смирнов" placeholder="Введите фамилию">
+              </div>
+              
+              <div class="form-field" data-id="2">
+                <label class="form-field__label" data-id="2">Имя</label>
+                <input type="text" name="first_name" class="form-field__input js-first-name-input" value="Владимир" placeholder="Введите имя">
+              </div>
+              
+              <div class="form-field" data-id="3">
+                <label class="form-field__label" data-id="3">Отчество</label>
+                <input type="text" name="middle_name" class="form-field__input js-middle-name-input" placeholder="Введите отчество">
+              </div>
+              
+              <div class="form-field" data-id="4">
+                <label class="form-field__label" data-id="4">Пол</label>
+                <div class="form-field-container__wrapper">
+                  <input type="text" name="gender" id="gender" class="form-field__input form-field__input--dropdown js-dropdown-input js-gender-input" readonly placeholder="Выберите пол">
+                  <div class="form-field-container">
+                    <div class="form-field-container__item js-gender-item">Мужской</div>
+                    <div class="form-field-container__item js-gender-item">Женский</div>
+                  </div>
+                  <div class="form-field-container__arrow"></div>
+                </div>
+              </div>
+              
+              <div class="form-field" data-id="5">
+                <label class="form-field__label" data-id="5">Дата рождения</label>
+                <input type="text" name="birth_date" class="form-field__input form-field__input--date js-birth-date-input" readonly>
+              </div>
+              
+              <div class="form-field" data-id="6">
+                <label class="form-field__label" data-id="6">Город</label>
+                <div class="form-field-container__wrapper">
+                  <input type="text" name="city" id="city" class="form-field__input form-field__input--dropdown js-dropdown-input js-city-input" readonly placeholder="Выберите город">
+                  <div class="form-field-container">
+                    <div class="form-field-container-search">
+                      <div class="form-field-container-search-icon"></div>
+                      <input type="text" class="form-field-container__input js-city-input-search" placeholder="Поиск">
+                      <div class="form-field-container-search-clear js-city-input-search-clear"></div>
+                    </div>
+                    <div class="form-field-container__list js-city-list">
+                      <div class="form-field-container__item js-city-item">
+                        <div class="form-field-container__item-city">Москва</div>
+                        <div class="form-field-container__item-region">Московская область</div>
+                      </div>
+                      <div class="form-field-container__item js-city-item">
+                        <div class="form-field-container__item-city">Санкт-Петербург</div>
+                        <div class="form-field-container__item-region">Ленинградская область</div>
+                      </div>
+                      <div class="form-field-container__item js-city-item">
+                        <div class="form-field-container__item-city">Красноярск</div>
+                        <div class="form-field-container__item-region">Красноярский край</div>
+                      </div>
+                      <div class="form-field-container__item js-city-item">
+                        <div class="form-field-container__item-city">Новосибирск</div>
+                        <div class="form-field-container__item-region">Новосибирская область</div>
+                      </div>
+                      <div class="form-field-container__item js-city-item">
+                        <div class="form-field-container__item-city">Екатеринбург</div>
+                        <div class="form-field-container__item-region">Свердловская область</div>
+                      </div>
+                      <div class="form-field-container__item js-city-item">
+                        <div class="form-field-container__item-city">Казань</div>
+                        <div class="form-field-container__item-region">Татарстан</div>
+                      </div>
+                      <div class="form-field-container__item js-city-item">
+                        <div class="form-field-container__item-city">Самара</div>
+                        <div class="form-field-container__item-region">Самарская область</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="form-field-container__arrow"></div>
+                </div>
+              </div>
+              
+              <div class="form-field" data-id="7">
+                <label class="form-field__label" data-id="7">Адрес</label>
+                <div class="form-field-container__wrapper">
+                  <input type="text" name="address" class="form-field__input js-address-input" placeholder="Введите адрес">
+                  <div class="form-field-container-address js-address-list"></div>
+                </div>
+              </div>
+              
+              <div class="form-field" data-id="8">
+                <label class="form-field__label" data-id="8">Телефон</label>
+                <input type="text" name="phone" class="form-field__input js-phone-input" placeholder="+7(000)000-00-00">
+              </div>
+                
+              <button type="submit" class="save-button js-save-button" disabled>Сохранить</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__content">
+          <span class="footer__copyright">© 2011-2023,</span>
+          <a href="#" class="footer__link">Сделано в Лаконизм</a>
+        </div>
+      </div>
+    </footer>
+    <script src="https://unpkg.com/imask@7.6.1/dist/imask.js"></script>
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+@use './_variables.scss' as *;
+@use './_mixins.scss' as *;
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2xl);
+  padding: 2.1875rem 0;
+  &__link {
+    font-size: var(--font-size-xs);
+    line-height: 1.4;
+    color: var(--color-text-breadcrumb);
+    @include transition(color);
+    &:not(:last-of-type) {
+      position: relative;
+      &:after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        right: -0.8125rem;
+        transform: translateY(-50%);
+        width: 0;
+        height: 0;
+        border-radius: var(--radius-full);
+        border: 0.0625rem solid var(--color-text-breadcrumb);
+      }
+      &:hover {
+        color: var(--color-primary);
+      }
+    }
+    &:last-of-type {
+      pointer-events: none;
+    }
+  }
+}
