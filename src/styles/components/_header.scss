@@ -54,7 +54,7 @@
   display: inline-block;
   width: var(--size-logo-width);
   height: var(--size-logo-height);
-  background: url('../../image/logo.svg') no-repeat center/contain;
+  background: url('../image/logo.svg') no-repeat center/contain;
 }
 
 .location {
@@ -64,7 +64,7 @@
   &__img {
     width: var(--size-icon-lg);
     height: var(--size-icon-lg);
-    background: url('../../image/icons/location.svg') no-repeat center/contain;
+    background: url('../image/icons/location.svg') no-repeat center/contain;
   }
   &__text {
     font-weight: var(--font-weight-semibold);
@@ -177,7 +177,7 @@
       color: var(--color-text-secondary);
     }
     .location__img {
-      background: url('../../image/icons/location.svg') no-repeat center/contain;
+      background: url('../image/icons/location.svg') no-repeat center/contain;
       filter: brightness(0);
     }
   }

@@ -57,17 +57,17 @@
     }
     &[data-id="1"] {
       &:after {
-        background: url('../../image/icons/megaphone.svg') no-repeat left center;
+        background: url('../image/icons/megaphone.svg') no-repeat left center;
       }
     }
     &[data-id="2"] {
       &:after {
-        background: url('../../image/icons/question.svg') no-repeat left center;
+        background: url('../image/icons/question.svg') no-repeat left center;
       }
     }
     &[data-id="3"] {
       &:after {
-        background: url('../../image/icons/setting.svg') no-repeat left center;
+        background: url('../image/icons/setting.svg') no-repeat left center;
       }
     }
     &--active,
